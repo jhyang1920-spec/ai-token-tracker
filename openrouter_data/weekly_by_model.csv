@@ -6128,10 +6128,10 @@ week_start,days,complete_week,rank,author,model_permaslug,model_group,total_toke
 2026-11-30,7,True,14,anthropic,anthropic/claude-sonnet-5.5-20260928,anthropic/claude-sonnet-5.5,3083896768882,1.303
 2026-11-30,7,True,15,baidu,baidu/ernie-5.5-flash-preview-20261110:free,baidu/ernie-5.5-flash-preview:free,3004010294585,1.269
 2026-11-30,7,True,16,typesafe,typesafe/jev-1.13-20260917,typesafe/jev-1.13,2928043142444,1.237
-2026-11-30,7,True,17,nvidia,nvidia/nemotron-3.5-super-vl-20261015:free,nvidia/nemotron-3.5-super-vl:free,2926550518692,1.237
+2026-11-30,7,True,17,nvidia,nvidia/nemotron-3.5-super-vl-20261015:free,nvidia/nemotron-3.5-super-vl:free,2926550648889,1.237
 2026-11-30,7,True,18,typesafe,typesafe/jev-1.14-20261014,typesafe/jev-1.14,2816928797717,1.19
 2026-11-30,7,True,19,openai,openai/gpt-6.2-sol-20261117,openai/gpt-6.2-sol,2479109510936,1.048
-2026-11-30,7,True,20,deepseek,deepseek/deepseek-v4-flash-20260731,deepseek/deepseek-v4-flash,2413753100023,1.02
+2026-11-30,7,True,20,deepseek,deepseek/deepseek-v4-flash-20260731,deepseek/deepseek-v4-flash,2413753227744,1.02
 2026-11-30,7,True,21,xiaomi,xiaomi/mimo-v2.6-flash-20260921,xiaomi/mimo-v2.6-flash,2373820640663,1.003
 2026-11-30,7,True,22,amazon,amazon/ergo-1.0-20261201,amazon/ergo-1.0,2084359767529,0.881
 2026-11-30,7,True,23,openai,openai/gpt-6.1-sol-20260929,openai/gpt-6.1-sol,1906132815693,0.806
@@ -6175,4 +6175,4 @@ week_start,days,complete_week,rank,author,model_permaslug,model_group,total_toke
 2026-11-30,7,True,61,google,google/gemma-4-26b-a4b-it-20260403,google/gemma-4-26b-a4b-it,92812214338,0.039
 2026-11-30,7,True,62,google,google/gemini-4-argon-20261013,google/gemini-4-argon,88529856899,0.037
 2026-11-30,7,True,63,perplexity,perplexity/pplx-decider-v1.2-20261016,perplexity/pplx-decider-v1.2,84433409914,0.036
-2026-11-30,7,True,,other,other,other,15692421166566,6.631
+2026-11-30,7,True,,other,other,other,15692671860307,6.632
