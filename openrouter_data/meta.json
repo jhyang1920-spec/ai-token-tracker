@@ -1,9 +1,9 @@
 {
-  "as_of": "2027-01-01T13:36:11.595Z",
+  "as_of": "2027-01-02T12:09:01.838Z",
   "fetched_range": [
-    "2026-12-23",
-    "2026-12-31"
+    "2026-12-24",
+    "2027-01-01"
   ],
-  "daily_rows": 37128,
-  "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2027-01-01T13:36:11.595Z. Licensed under CC BY 4.0."
+  "daily_rows": 37179,
+  "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2027-01-02T12:09:01.838Z. Licensed under CC BY 4.0."
 }
